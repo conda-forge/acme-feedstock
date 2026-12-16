@@ -24,7 +24,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - cryptography >=47.0.0
-    - josepy >=2.0.0
+    - josepy >=2.4.0
     - pyopenssl >=25.0.0
     - pyrfc3339
     - requests >=2.25.1
