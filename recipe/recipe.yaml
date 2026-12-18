@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.12.0"
+  version: "5.12.1"
 
 package:
   name: acme
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/acme/acme-${{ version }}.tar.gz
-  sha256: e4270f5c0b9d1999ccac9ea8eda5b183cd29ac9832daaf3edf37765187644b50
+  sha256: d237d423c546f3de27c39e6d7aa941fd26c3ad58f5cd4d93c03c0d9bff05a924
 
 build:
   number: 0
